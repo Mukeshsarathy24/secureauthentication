@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forgot password</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+  <h1>Forgot password</h1>
+  <form id="forgot">
+    <input name="email" type="email" placeholder="Email" required>
+    <button>Send OTP</button>
+  </form>
+  <form id="reset" hidden>
+    <input name="email" type="email" placeholder="Email" required>
+    <input name="otp" inputmode="numeric" maxlength="6" placeholder="6-digit OTP" required>
+    <input name="password" type="password" placeholder="New password" required>
+    <button>Change password</button>
+  </form>
+  <p id="msg"></p>
+  <p><a href="index.html">Back to login</a></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaSecure | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            NexaSecure
+        </div>
+
+        <p class="menu-title">WORKSPACE</p>
+
+        <a href="#" class="nav active">▦ Dashboard</a>
+        <a href="#account" class="nav">♙ My Account</a>
+        <a href="#security" class="nav">◇ Security</a>
+
+        <div class="sidebar-bottom">
+            <div class="avatar" id="avatar">N</div>
+            <div>
+                <strong id="sidebarName">User</strong>
+                <small>Secure Member</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <p class="subtitle">NEXASECURE WORKSPACE</p>
+                <h1>Dashboard Overview</h1>
+                <p class="description">
+                    Monitor your account and security at a glance.
+                </p>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout ↗
+            </button>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <section class="welcome">
+
+            <p>YOUR SECURE SPACE</p>
+
+            <h2 id="welcomeName">
+                Welcome back!
+            </h2>
+
+            <p>
+                Your digital identity is protected.
+                Manage your account from one place.
+            </p>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">✓</div>
+                <p>Account Status</p>
+                <h2>Active</h2>
+                <small>Your account is active</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">◇</div>
+                <p>Security Status</p>
+                <h2>Protected</h2>
+                <small>Secure authentication</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">♙</div>
+                <p>Access Level</p>
+                <h2 id="userRole">Member</h2>
+                <small>Role-based access</small>
+            </div>
+
+        </section>
+
+
+        <!-- ACCOUNT INFORMATION -->
+        <section class="content-grid">
+
+            <div class="panel" id="account">
+
+                <h3>Account Information</h3>
+
+                <div class="info">
+                    <span>Full Name</span>
+                    <strong id="profileName">Loading...</strong>
+                </div>
+
+                <div class="info">
+                    <span>Email Address</span>
+                    <strong id="profileEmail">Loading...</strong>
+                </div>
+
+                <div class="info">
+                    <span>Account Role</span>
+                    <strong id="profileRole">Loading...</strong>
+                </div>
+
+                <div class="info">
+                    <span>Status</span>
+                    <strong class="verified">Verified</strong>
+                </div>
+
+            </div>
+
+
+            <div class="panel" id="security">
+
+                <h3>Security Centre</h3>
+
+                <div class="security-item">
+                    <span>✓</span>
+                    <div>
+                        <strong>Email Verification</strong>
+                        <small>Your email verification is complete.</small>
+                    </div>
+                </div>
+
+                <div class="security-item">
+                    <span>◇</span>
+                    <div>
+                        <strong>Secure Authentication</strong>
+                        <small>Your account uses protected login.</small>
+                    </div>
+                </div>
+
+                <div class="security-item">
+                    <span>⌑</span>
+                    <div>
+                        <strong>Password Protection</strong>
+                        <small>Your password is securely protected.</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 NexaSecure. All rights reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
